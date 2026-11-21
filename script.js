@@ -67,6 +67,8 @@
     var ul = el("ul", "plain-list");
     [
       ["Gridfinity lidded bin", "/Cadovafinity/bins/lidded/"],
+      ["Gridfinity standard bin", "/Cadovafinity/bins/standard/"],
+      ["Gridfinity spiral vase bin", "/Cadovafinity/bins/vase/"],
       ["Gridfinity baseplate", "/Cadovafinity/baseplate/"]
     ].forEach(function (entry) {
       var li = el("li");
