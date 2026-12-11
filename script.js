@@ -69,7 +69,8 @@
       ["Gridfinity lidded bin", "/Cadovafinity/bins/lidded/"],
       ["Gridfinity standard bin", "/Cadovafinity/bins/standard/"],
       ["Gridfinity spiral vase bin", "/Cadovafinity/bins/vase/"],
-      ["Gridfinity baseplate", "/Cadovafinity/baseplate/"]
+      ["Gridfinity baseplate", "/Cadovafinity/baseplate/"],
+      ["Model kit sprue holder", "/SprueHolder/"]
     ].forEach(function (entry) {
       var li = el("li");
       var a = el("a", "", entry[0]);

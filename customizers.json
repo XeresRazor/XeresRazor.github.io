@@ -45,5 +45,17 @@
     ],
     "source": "https://github.com/XeresRazor/Cadovafinity",
     "updated": "2026-11-20"
+  },
+  {
+    "title": "Model kit sprue holder",
+    "description": "A holder for model kit sprues that works like reversed tweezers: squeeze the base to open the jaws, release to clamp. Set the size, springs and jaw fit, preview the PETG base with its soft TPU skin and the two-material jaws, and download them as 3MF. Includes small test prints for the springs, arm guides, rear skin and slot fit.",
+    "url": "/SprueHolder/",
+    "tags": [
+      "Model kits",
+      "sprue holder",
+      "multi-material"
+    ],
+    "source": "https://github.com/XeresRazor/SprueHolder",
+    "updated": "2026-12-11"
   }
 ]
