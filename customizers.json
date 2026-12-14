@@ -48,7 +48,7 @@
   },
   {
     "title": "Model kit sprue holder",
-    "description": "A holder for model kit sprues that works like reversed tweezers: squeeze the base to open the jaws, release to clamp. Set the size, springs and jaw fit, preview the PETG base with its soft TPU skin and the two-material jaws, and download them as 3MF. Includes small test prints for the springs, arm guides, rear skin and slot fit.",
+    "description": "A holder for model kit sprues that works like reversed tweezers: squeeze the base to open the jaws, release to clamp. Choose how many spring sections, the jaw pad style (square, rounded or circular), pad size, rows and slope, preview the PETG base with its soft TPU skin and the multi-material jaws, and download them as 3MF, or fused into single-material parts. A slot sweep plate and a test jaw tune the jaw fit for your printer.",
     "url": "/SprueHolder/",
     "tags": [
       "Model kits",
@@ -56,7 +56,7 @@
       "multi-material"
     ],
     "source": "https://github.com/XeresRazor/SprueHolder",
-    "version": "0.1.0",
-    "updated": "2026-12-11"
+    "version": "0.2.0",
+    "updated": "2026-12-14"
   }
 ]
